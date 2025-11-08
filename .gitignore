@@ -1,0 +1,5 @@
+# .gitignore
+.env
+
+# Firebase service account key (sensitive - do not commit)
+keys/serviceAccountKey.json

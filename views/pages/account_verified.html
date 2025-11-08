@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="appTitle">My Application</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <script src="/static/js/lang.js"></script>
+</head>
+<body onload="setLanguage()">
+<nav>
+    <a href="/" data-lang="navHome">Home</a>
+    <a href="/gallery" data-lang="navGallery">Gallery</a>
+    <a href="/faq" data-lang="navFaq">FAQ</a>
+    <a href="/privacy_policy" data-lang="navPrivacyPolicy">Privacy Policy</a>
+    <a href="/eula" data-lang="navEula">EULA</a> 
+</nav>
+
+
+<div class="container">
+    <div class="content">
+        <h2 class="page-title">{{ .Title }}</h2>
+        <p>{{ .Message }}</p>
+        <a href="/" class="btn">Go Home</a>
+    </div>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="appTitle">My Application</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <script src="/static/js/lang.js"></script>
+</head>
+<body onload="setLanguage()">
+<nav>
+    <a href="/" data-lang="navHome">Home</a>
+    <a href="/gallery" data-lang="navGallery">Gallery</a>
+    <a href="/faq" data-lang="navFaq">FAQ</a>
+    <a href="/privacy_policy" data-lang="navPrivacyPolicy">Privacy Policy</a>
+    <a href="/eula" data-lang="navEula">EULA</a> 
+</nav>
+
+<div class="container">
+    <div id="faq" class="content">
+        <h2 class="page-title" data-lang="faqTitle">Frequently Asked Questions</h2>
+        <h3 data-lang="faqQuestion1">What is this application about?</h3>
+        <p data-lang="faqAnswer1">This application is a mobile game that lets you explore and enjoy strategic gameplay with friends.</p>
+        <h3 data-lang="faqQuestion2">How can I download the game?</h3>
+        <p data-lang="faqAnswer2">You can download the game from the Google Play Store or Apple App Store using the links provided on the home page.</p>
+        <h3 data-lang="faqQuestion3">Is the game free to play?</h3>
+        <p data-lang="faqAnswer3">Yes, the game is free to play with optional in-game purchases available.</p>
+    </div>
+</div>
+
+<div id="fullscreen-overlay" class="fullscreen-overlay" onclick="closeFullscreen()">
+    <img id="fullscreen-image" class="fullscreen-image">
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>

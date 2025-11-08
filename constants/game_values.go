@@ -1,0 +1,95 @@
+package constants
+
+import "time"
+
+const (
+	DEFAULT_HEALTH                          = 100
+	HEALTH_PER_LEVEL                        = 15
+	HEALTH_PER_MINUTE                       = 0.1
+	DEFAULT_ENERGY                          = 100
+	ENERGY_PER_LEVEL                        = 10
+	ENERGY_PER_MINUTE                       = 2
+	COUNTDOWN_SECONDS_TO_NEXT_JOB           = 10
+	COUNTDOWN_SECONDS_TO_NEXT_PARTY_JOB     = 60
+	RELOCATION_COOLDOWN                     = 60 // as minutes
+	SYSTEM_SHOP_TRADE_GENERATION_COOLDOWN   = 360
+	MISSION_COOLDOWN_MINUTES                = 240 // Cooldown in minutes between starting missions
+	GANG_CREATION_COST                      = 10000
+	GANG_MAX_MEMBER_AMOUNT                  = 30
+	PROPERTY_NAME_CHANGE_COST               = 1000
+	PROPERTY_SHOP_DEFAULT_ITEM_STOCK_AMOUNT = 2
+	DISCORD_LINK                            = "https://discord.gg/cPEnpJ2D2m"
+
+	MAX_PROPERTY_AMOUNT                      = 6
+	BASE_ITEM_DROP_CHANCE                   = 2.5
+	ITEM_DROP_ROLL_CAP                      = 10.0	// Each roll is capped at 10%
+	DEFAULT_MAX_DEPOSIT_AMOUNT_FOR_FLAT      = 10000
+	MAX_DEPOSIT_AMOUNT_FOR_SHOP              = 200000
+	MAX_DEPOSIT_AMOUNT_FOR_PRODUCTION_SITE   = 100000
+	MAX_DEPOSIT_AMOUNT_FOR_CASINO           =  100000
+	MAX_DEPOSIT_AMOUNT_FOR_GARAGE           = 20000
+	CHANGE_PROPERTY_LOCATION_COST           = 200
+	REMOVE_ONE_ENCOUNTER_COST = 1
+	REMOVE_ALL_ENCOUNTERS_COST = 20
+	PRODUCTION_SITE_DEFAULT_STOCK_AMOUNT     = 20
+	PRODUCTION_SITE_DEFAULT_MAX_ALLOWED_ITEM = 2
+	PRODUCTION_SITE_NEXT_PRODUCTION_TIME_BUFFER = 5 * time.Minute
+	CONFINED_COOLDOWN_DURATION = 30 * time.Minute
+	MIN_DURABILITY_FOR_EQUIPMENT = 10
+	EQUIPPED_ITEMS_HOURLY_DECAY_RATE = 1
+	EQUIPPED_ITEMS_AFTER_FIGHT_DECAY_RATE = 4
+
+	CASINO_DEFAULT_MINIMUM_BET_AMOUNT = 10
+	CASINO_DEFAULT_MAXIMUM_BET_AMOUNT = 2000
+	CASINO_WIN_RATE = 1.5
+
+	JOB_TRIBUTE_RATE = 0.05
+	PARTY_TRIBUTE_RATE = 0.05
+	SHOP_TRIBUTE_RATE = 0.09
+	PRODUCTION_SITE_TRIBUTE_RATE = 0.12
+	CASINO_TRIBUTE_RATE = 0.10
+	GARAGE_TRIBUTE_RATE = 0.10
+	PARTY_JOB_ITEM_DROP_MULTIPLIER = 1.4
+
+	AUCTION_DURATION_HOURS = 12
+	AUCTION_START_FEE = 0.1
+	MIN_AUCTION_ENTRANCE_PRICE = 5000
+
+	ONE_SHADOW_COIN_TO_MONEY_RATIO = 1500
+
+	// District Fight Tribute Distribution
+	DISTRICT_FIGHT_TRIBUTE_MONEY_SHARE        = 0.5 // Percentage of total tribute given as money
+	DISTRICT_FIGHT_TRIBUTE_SHADOW_COIN_SHARE  = 0.5 // Percentage of total tribute given as Shadow Coins
+	DISTRICT_FIGHT_ATTACKERS_SHARE            = 0.8 // Percentage of tributes for attackers
+	DISTRICT_FIGHT_GANG_MEMBERS_SHARE         = 0.2 // Percentage of tributes for all gang members
+	POINTS_GAIN_IN_TARGET_DISTRICT           = 2
+	POINTS_GAIN_IN_NON_TARGET_DISTRICT       = 1
+
+	INVESTIGATION_COST = 500
+
+	// Regeneration bonuses
+	REGEN_BONUS_PER_LEVEL_FACTOR = 0.2 // Multiplier for level bonus on HP/Energy regen
+
+	GUARD_TYPE_1_DEFAULT_PARTY_JOB_PER_MINUTE = 1
+	GUARD_TYPE_1_DEFAULT_SOLO_JOB_PER_MINUTE = 1
+
+	GUARD_TYPE_1_DEFAULT_SOLO_JOB_MONEY_YIELD = 0.2 // comparing to user
+	GUARD_TYPE_1_DEFAULT_SOLO_JOB_EXPERIENCE_YIELD = 0.2 // comparing to user
+	GUARD_TYPE_1_DEFAULT_SOLO_JOB_ITEM_YIELD = 0.2 // comparing to user
+
+	GUARD_TYPE_1_DEFAULT_PARTY_JOB_ENERGY_COST = 5.0 // Energy cost for guard to execute party job
+	GUARD_TYPE_1_DEFAULT_PARTY_JOB_EXPERIENCE_GAIN = 3.0 // Experience gain for guard when completing party job
+
+	GUARD_TYPE_1_DEFAULT_SOLO_JOB_ENERGY_COST = 8.0 // Energy cost for guard to execute solo job
+	GUARD_TYPE_1_DEFAULT_SOLO_JOB_EXPERIENCE_GAIN = 2.0 // Experience gain for guard when completing solo job
+
+	PARTY_JOB_COOLDOWN = 50 * time.Second
+
+	GUARD_TYPE_1_BASE_SALARY = 500
+	GUARD_TYPE_1_SALARY_PER_UPGRADE_LEVEL = 100
+
+	GUARD_TYPE_2_BASE_SALARY = 250
+	GUARD_TYPE_2_SALARY_PER_UPGRADE_LEVEL = 50
+)
+
+var LANGUAGES = []string{"en"} // This works for an array of strings

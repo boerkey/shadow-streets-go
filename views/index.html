@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="appTitle">My Application</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <script src="/static/js/lang.js"></script>
+</head>
+<body onload="setLanguage()">
+<nav>
+    <a href="/" data-lang="navHome">Home</a>
+    <a href="/gallery" data-lang="navGallery">Gallery</a>
+    <a href="/faq" data-lang="navFaq">FAQ</a>
+    <a href="/privacy_policy" data-lang="navPrivacyPolicy">Privacy Policy</a>
+    <a href="/eula" data-lang="navEula">EULA</a>
+</nav>
+
+<div class="container">
+    <div id="home" class="content">
+        <h1 class="page-title" data-lang="homeTitle">Shadow Streets</h1>
+        <p class="download-text" data-lang="downloadText">Download</p>
+        <div class="store-links">
+            <div class="store-item">
+                <a href="https://play.google.com/store/apps/details?id=com.shadowstreets" target="_blank">
+                    <img src="static/images/google_play.png" alt="Google Play Store">
+                </a>
+            </div>
+            <div class="store-item">
+                <a href="https://apps.apple.com/us/app/shadow-streets/id6744364789" target="_blank">
+                    <img src="static/images/apple_store.png" alt="Apple App Store">
+                </a>
+            </div>
+        </div>
+        <div class="gallery">
+            <img style="cursor: pointer" src="static/images/1.png" alt="Game Screenshot 1" onclick="openFullscreen(this)">
+            <img style="cursor: pointer" src="static/images/2.png" alt="Game Screenshot 2" onclick="openFullscreen(this)">
+            <img style="cursor: pointer" src="static/images/3.png" alt="Game Screenshot 3" onclick="openFullscreen(this)">
+            <img style="cursor: pointer" src="static/images/4.png" alt="Game Screenshot 4" onclick="openFullscreen(this)">
+        </div>
+    </div>
+</div>
+
+<div id="fullscreen-overlay" class="fullscreen-overlay" onclick="closeFullscreen()">
+    <img id="fullscreen-image" class="fullscreen-image">
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
